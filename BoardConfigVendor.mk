@@ -21,7 +21,6 @@ AB_OTA_PARTITIONS += \
     oplusstanvbk \
     pdp \
     pdp_cdb \
-    pvmfw \
     qupfw \
     shrm \
     soccp_dcd \
